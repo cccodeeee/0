@@ -1,0 +1,1943 @@
+{
+  "single": [
+    {
+      "group": "g2",
+      "term": "QB",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(17*N**2 + 91*N + 98)/(540*N + 1080)",
+      "N2": "49/540"
+    },
+    {
+      "group": "g2",
+      "term": "ghost",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(N**2 + 50*N + 220)/(720*N + 1440)",
+      "N2": "11/72"
+    },
+    {
+      "group": "g2",
+      "term": "mass",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(N - 2)*(43*N**3 + 422*N**2 + 1400*N + 1552)/(12960*(N + 2)**2)",
+      "N2": "-97/1620"
+    },
+    {
+      "group": "g2",
+      "term": "gauge",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(127*N**3 + 1504*N**2 + 5384*N + 5312)/(12960*(N + 2)**2)",
+      "N2": "83/810"
+    },
+    {
+      "group": "g2",
+      "term": "EH",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(37*N**4 + 505*N**3 + 2222*N**2 + 3356*N + 432)/(12960*(N + 2)**2)",
+      "N2": "-1/120"
+    },
+    {
+      "group": "g2",
+      "term": "AH",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(9*N**2 + 91*N + 212)/(360*N + 720)",
+      "N2": "53/180"
+    },
+    {
+      "group": "g2",
+      "term": "contact",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(N + 4)/180",
+      "N2": "-1/45"
+    },
+    {
+      "group": "g3",
+      "term": "QB",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(7*N**2 + 38*N + 41)/(135*N + 270)",
+      "N2": "-41/270"
+    },
+    {
+      "group": "g3",
+      "term": "ghost",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(N**2 + 30*N + 124)/(360*N + 720)",
+      "N2": "-31/180"
+    },
+    {
+      "group": "g3",
+      "term": "mass",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(N - 2)*(13*N**3 + 114*N**2 + 322*N + 308)/(3240*(N + 2)**2)",
+      "N2": "77/1620"
+    },
+    {
+      "group": "g3",
+      "term": "gauge",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(9*N**3 + 199*N**2 + 906*N + 948)/(3240*(N + 2)**2)",
+      "N2": "-79/1080"
+    },
+    {
+      "group": "g3",
+      "term": "EH",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(49*N**4 + 409*N**3 + 620*N**2 - 1884*N - 4576)/(12960*(N + 2)**2)",
+      "N2": "-143/1620"
+    },
+    {
+      "group": "g3",
+      "term": "AH",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(7*N**2 + 40*N - 43)/(180*N + 360)",
+      "N2": "43/360"
+    },
+    {
+      "group": "g3",
+      "term": "contact",
+      "background": "mixed",
+      "probe": 0,
+      "R": "0",
+      "N2": "0"
+    },
+    {
+      "group": "g5",
+      "term": "QB",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(30*N**3 + 65*N**2 - 3177*N - 10252)/(2700*N + 5400)",
+      "N2": "-2563/1350"
+    },
+    {
+      "group": "g5",
+      "term": "ghost",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(137*N**2 + 4493*N + 13684)/(1080*N + 2160)",
+      "N2": "3421/540"
+    },
+    {
+      "group": "g5",
+      "term": "mass",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(N - 2)*(925*N**2 + 3067*N - 2258)/(5400*N + 10800)",
+      "N2": "1129/2700"
+    },
+    {
+      "group": "g5",
+      "term": "gauge",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(2025*N**3 + 23239*N**2 + 80662*N + 85848)/(5400*(N + 2)**2)",
+      "N2": "-3577/900"
+    },
+    {
+      "group": "g5",
+      "term": "EH",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(905*N**4 - 433*N**3 - 35766*N**2 - 55092*N + 13656)/(5400*(N + 2)**2)",
+      "N2": "-569/900"
+    },
+    {
+      "group": "g5",
+      "term": "AH",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(10*N**3 - 534*N**2 - 3289*N - 237)/(270*N + 540)",
+      "N2": "79/180"
+    },
+    {
+      "group": "g5",
+      "term": "contact",
+      "background": "mixed",
+      "probe": 0,
+      "R": "0",
+      "N2": "0"
+    },
+    {
+      "group": "g2",
+      "term": "QB",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(9*N**2 + 131*N + 338)/(540*N + 1080)",
+      "N2": "169/540"
+    },
+    {
+      "group": "g2",
+      "term": "ghost",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(7*N**2 + 350*N + 1028)/(720*N + 1440)",
+      "N2": "-257/360"
+    },
+    {
+      "group": "g2",
+      "term": "mass",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(N - 2)*(301*N**3 + 1226*N**2 - 1080*N - 5008)/(12960*(N + 2)**2)",
+      "N2": "-313/1620"
+    },
+    {
+      "group": "g2",
+      "term": "gauge",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(71*N**3 + 5984*N**2 + 33736*N + 45760)/(12960*(N + 2)**2)",
+      "N2": "143/162"
+    },
+    {
+      "group": "g2",
+      "term": "EH",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(259*N**4 + 2383*N**3 + 2754*N**2 - 18236*N - 32816)/(12960*(N + 2)**2)",
+      "N2": "-2051/3240"
+    },
+    {
+      "group": "g2",
+      "term": "AH",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(N**2 - 61*N - 204)/(360*N + 720)",
+      "N2": "-17/60"
+    },
+    {
+      "group": "g2",
+      "term": "contact",
+      "background": "mixed",
+      "probe": 1,
+      "R": "7*N**2*(N + 4)/180",
+      "N2": "7/45"
+    },
+    {
+      "group": "g3",
+      "term": "QB",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(79*N**2 + 686*N + 1103)/(540*N + 1080)",
+      "N2": "1103/1080"
+    },
+    {
+      "group": "g3",
+      "term": "ghost",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(5*N**2 + 471*N + 1434)/(720*N + 1440)",
+      "N2": "-239/240"
+    },
+    {
+      "group": "g3",
+      "term": "mass",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(N - 2)*(193*N**3 + 217*N**2 - 3176*N - 5768)/(12960*(N + 2)**2)",
+      "N2": "-721/3240"
+    },
+    {
+      "group": "g3",
+      "term": "gauge",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(13*N**3 + 8773*N**2 + 50398*N + 64640)/(12960*(N + 2)**2)",
+      "N2": "101/81"
+    },
+    {
+      "group": "g3",
+      "term": "EH",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(121*N**4 + 3142*N**3 + 12391*N**2 + 6166*N - 12496)/(12960*(N + 2)**2)",
+      "N2": "-781/3240"
+    },
+    {
+      "group": "g3",
+      "term": "AH",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(79*N**2 + 30*N - 2222)/(720*N + 1440)",
+      "N2": "-1111/720"
+    },
+    {
+      "group": "g3",
+      "term": "contact",
+      "background": "mixed",
+      "probe": 1,
+      "R": "0",
+      "N2": "0"
+    },
+    {
+      "group": "g5",
+      "term": "QB",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(9*N**3 + 822*N**2 + 6777*N + 13724)/(1350*N + 2700)",
+      "N2": "3431/675"
+    },
+    {
+      "group": "g5",
+      "term": "ghost",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(1255*N**2 + 21307*N + 59484)/(2160*N + 4320)",
+      "N2": "-4957/360"
+    },
+    {
+      "group": "g5",
+      "term": "mass",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(N - 2)*(3561*N**2 + 11309*N - 11652)/(10800*N + 21600)",
+      "N2": "-971/900"
+    },
+    {
+      "group": "g5",
+      "term": "gauge",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(8885*N**3 + 99045*N**2 + 336744*N + 356624)/(10800*(N + 2)**2)",
+      "N2": "22289/2700"
+    },
+    {
+      "group": "g5",
+      "term": "EH",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(3561*N**4 - 943*N**3 - 147398*N**2 - 260782*N - 4728)/(10800*(N + 2)**2)",
+      "N2": "-197/1800"
+    },
+    {
+      "group": "g5",
+      "term": "AH",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(10*N**3 - 2141*N**2 - 13319*N - 3608)/(540*N + 1080)",
+      "N2": "-451/135"
+    },
+    {
+      "group": "g5",
+      "term": "contact",
+      "background": "mixed",
+      "probe": 1,
+      "R": "0",
+      "N2": "0"
+    },
+    {
+      "group": "g2",
+      "term": "QB",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(5*N**2 + 19*N + 2)/(270*N + 540)",
+      "N2": "1/270"
+    },
+    {
+      "group": "g2",
+      "term": "ghost",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(N**2 + 50*N + 172)/(360*N + 720)",
+      "N2": "43/180"
+    },
+    {
+      "group": "g2",
+      "term": "mass",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(N - 2)*(43*N**2 + 174*N + 32)/(6480*N + 12960)",
+      "N2": "-2/405"
+    },
+    {
+      "group": "g2",
+      "term": "gauge",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(37*N**3 - 44*N**2 - 1312*N - 2464)/(6480*(N + 2)**2)",
+      "N2": "-77/810"
+    },
+    {
+      "group": "g2",
+      "term": "EH",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(37*N**4 + 397*N**3 + 1022*N**2 - 556*N - 2928)/(6480*(N + 2)**2)",
+      "N2": "61/540"
+    },
+    {
+      "group": "g2",
+      "term": "AH",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(3*N**2 + 37*N + 92)/(180*N + 360)",
+      "N2": "23/90"
+    },
+    {
+      "group": "g2",
+      "term": "contact",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(N + 4)/90",
+      "N2": "-2/45"
+    },
+    {
+      "group": "g3",
+      "term": "QB",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(5*N**2 + 54*N + 105)/(135*N + 270)",
+      "N2": "-7/18"
+    },
+    {
+      "group": "g3",
+      "term": "ghost",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(N**2 + 65*N + 210)/(180*N + 360)",
+      "N2": "7/12"
+    },
+    {
+      "group": "g3",
+      "term": "mass",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(N - 2)*(37*N**3 + 137*N**2 - 136*N - 536)/(3240*(N + 2)**2)",
+      "N2": "67/810"
+    },
+    {
+      "group": "g3",
+      "term": "gauge",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(7*N**2 + 913*N + 3404)/(3240*N + 6480)",
+      "N2": "-851/1620"
+    },
+    {
+      "group": "g3",
+      "term": "EH",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(59*N**4 + 865*N**3 + 2750*N**2 + 160*N - 4608)/(6480*(N + 2)**2)",
+      "N2": "8/45"
+    },
+    {
+      "group": "g3",
+      "term": "AH",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(5*N**2 - 40*N - 356)/(180*N + 360)",
+      "N2": "89/90"
+    },
+    {
+      "group": "g3",
+      "term": "contact",
+      "background": "original",
+      "probe": 0,
+      "R": "0",
+      "N2": "0"
+    },
+    {
+      "group": "g5",
+      "term": "QB",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(63*N**2 + 643*N + 1284)/(270*N + 540)",
+      "N2": "-107/45"
+    },
+    {
+      "group": "g5",
+      "term": "ghost",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(95*N**2 + 2379*N + 6948)/(540*N + 1080)",
+      "N2": "193/30"
+    },
+    {
+      "group": "g5",
+      "term": "mass",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(N - 2)*(83*N**2 + 249*N - 274)/(540*N + 1080)",
+      "N2": "137/270"
+    },
+    {
+      "group": "g5",
+      "term": "gauge",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(155*N**3 + 1929*N**2 + 7214*N + 8080)/(540*(N + 2)**2)",
+      "N2": "-101/27"
+    },
+    {
+      "group": "g5",
+      "term": "EH",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(81*N**4 + 13*N**3 - 2808*N**2 - 3740*N + 2432)/(540*(N + 2)**2)",
+      "N2": "-152/135"
+    },
+    {
+      "group": "g5",
+      "term": "AH",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(10*N**3 - 439*N**2 - 2793*N + 164)/(270*N + 540)",
+      "N2": "-41/135"
+    },
+    {
+      "group": "g5",
+      "term": "contact",
+      "background": "original",
+      "probe": 0,
+      "R": "0",
+      "N2": "0"
+    },
+    {
+      "group": "g2",
+      "term": "QB",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(5*N**2 + 63*N + 154)/(270*N + 540)",
+      "N2": "77/270"
+    },
+    {
+      "group": "g2",
+      "term": "ghost",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(3*N**2 + 150*N + 436)/(360*N + 720)",
+      "N2": "-109/180"
+    },
+    {
+      "group": "g2",
+      "term": "mass",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(N - 2)*(129*N**3 + 510*N**2 - 560*N - 2288)/(6480*(N + 2)**2)",
+      "N2": "-143/810"
+    },
+    {
+      "group": "g2",
+      "term": "gauge",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(13*N**3 + 904*N**2 + 5032*N + 6784)/(2160*(N + 2)**2)",
+      "N2": "106/135"
+    },
+    {
+      "group": "g2",
+      "term": "EH",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(111*N**4 + 1011*N**3 + 1066*N**2 - 8188*N - 14384)/(6480*(N + 2)**2)",
+      "N2": "-899/1620"
+    },
+    {
+      "group": "g2",
+      "term": "AH",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(N**2 - 21*N - 76)/(180*N + 360)",
+      "N2": "-19/90"
+    },
+    {
+      "group": "g2",
+      "term": "contact",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(N + 4)/30",
+      "N2": "2/15"
+    },
+    {
+      "group": "g3",
+      "term": "QB",
+      "background": "original",
+      "probe": 1,
+      "R": "4*N**2*(5*N**2 + 42*N + 66)/(135*N + 270)",
+      "N2": "44/45"
+    },
+    {
+      "group": "g3",
+      "term": "ghost",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(N**2 + 104*N + 312)/(180*N + 360)",
+      "N2": "-13/15"
+    },
+    {
+      "group": "g3",
+      "term": "mass",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(N - 2)*(20*N**3 + 7*N**2 - 410*N - 700)/(1620*(N + 2)**2)",
+      "N2": "-35/162"
+    },
+    {
+      "group": "g3",
+      "term": "gauge",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(N**3 + 516*N**2 + 2956*N + 3778)/(810*(N + 2)**2)",
+      "N2": "1889/1620"
+    },
+    {
+      "group": "g3",
+      "term": "EH",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(47*N**4 + 1387*N**3 + 5648*N**2 + 3172*N - 5088)/(6480*(N + 2)**2)",
+      "N2": "-53/270"
+    },
+    {
+      "group": "g3",
+      "term": "AH",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(10*N**2 + 10*N - 253)/(90*N + 180)",
+      "N2": "-253/180"
+    },
+    {
+      "group": "g3",
+      "term": "contact",
+      "background": "original",
+      "probe": 1,
+      "R": "0",
+      "N2": "0"
+    },
+    {
+      "group": "g5",
+      "term": "QB",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(155*N**2 + 1343*N + 2740)/(270*N + 540)",
+      "N2": "137/27"
+    },
+    {
+      "group": "g5",
+      "term": "ghost",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(295*N**2 + 5233*N + 14796)/(540*N + 1080)",
+      "N2": "-137/10"
+    },
+    {
+      "group": "g5",
+      "term": "mass",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(N - 2)*(179*N**2 + 571*N - 578)/(540*N + 1080)",
+      "N2": "-289/270"
+    },
+    {
+      "group": "g5",
+      "term": "gauge",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(449*N**3 + 4961*N**2 + 16834*N + 17824)/(540*(N + 2)**2)",
+      "N2": "1114/135"
+    },
+    {
+      "group": "g5",
+      "term": "EH",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(179*N**4 - 53*N**3 - 7418*N**2 - 13132*N - 288)/(540*(N + 2)**2)",
+      "N2": "-2/15"
+    },
+    {
+      "group": "g5",
+      "term": "AH",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(5*N**3 - 1080*N**2 - 6693*N - 1828)/(270*N + 540)",
+      "N2": "-457/135"
+    },
+    {
+      "group": "g5",
+      "term": "contact",
+      "background": "original",
+      "probe": 1,
+      "R": "0",
+      "N2": "0"
+    }
+  ],
+  "double": [
+    {
+      "group": "contact",
+      "term": "QBC",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(35*N**2 + 151*N + 38)/(270*N + 540)",
+      "N2": "-19/270",
+      "source": "v495_work/qbc_full_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "QBC",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(21*N**2 + 13*N - 30)/(270*N + 540)",
+      "N2": "1/18",
+      "source": "v495_work/qbc_full_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "QBC",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(15*N**3 + 555*N**2 + 2196*N + 532)/(1080*N + 2160)",
+      "N2": "-133/540",
+      "source": "v495_work/qbc_full_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "QBC",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(9*N**3 + 95*N**2 - 166*N - 312)/(1080*N + 2160)",
+      "N2": "13/90",
+      "source": "v495_work/qbc_full_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "QC_VHB",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(3*N**3 + 5*N**2 - 80*N - 36)/(90*(N + 2)**2)",
+      "N2": "-1/10",
+      "source": "v495_work/qc_contact_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "QC_VHB",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(5*N**3 + 11*N**2 - 160*N + 36)/(90*(N + 2)**2)",
+      "N2": "-1/10",
+      "source": "v495_work/qc_contact_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "QC_VHB",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(3*N**3 + 5*N**2 - 80*N - 36)/(180*(N + 2)**2)",
+      "N2": "-1/20",
+      "source": "v495_work/qc_contact_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "QC_VHB",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(9*N**3 + 23*N**2 - 320*N + 180)/(180*(N + 2)**2)",
+      "N2": "-1/4",
+      "source": "v495_work/qc_contact_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "A2Q3",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(8*N**3 + 145*N**2 + 356*N + 236)/(270*(N + 2)**2)",
+      "N2": "-59/270",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "A3Q2",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(12*N**3 - N**2 + 174*N + 368)/(270*(N + 2)**2)",
+      "N2": "-46/135",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "A2Q3",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(15*N**3 - 6*N**2 - 199*N - 194)/(135*(N + 2)**2)",
+      "N2": "-97/270",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "A3Q2",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(46*N**3 + 83*N**2 + 672*N + 1204)/(270*(N + 2)**2)",
+      "N2": "301/270",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "A2Q3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(4*N**3 + 245*N**2 + 784*N + 660)/(540*(N + 2)**2)",
+      "N2": "-11/36",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "A3Q2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(9*N**3 + 319*N**2 + 1020*N + 828)/(270*(N + 2)**2)",
+      "N2": "23/30",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "A2Q3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(98*N**3 - 129*N**2 - 1456*N - 1052)/(1080*(N + 2)**2)",
+      "N2": "-263/1080",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "A3Q2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(168*N**3 + 451*N**2 + 3718*N + 6208)/(1080*(N + 2)**2)",
+      "N2": "194/135",
+      "source": "v497_work/composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "AC_VHB",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(37*N**2 + 29*N - 30)/(45*(N + 2)**2)",
+      "N2": "1/6",
+      "source": "v498_work/contact_prop_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "AC_VHB",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(295*N**2 + 308*N + 156)/(180*(N + 2)**2)",
+      "N2": "13/60",
+      "source": "v498_work/contact_prop_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "AC_VHB",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(37*N**2 + 29*N - 30)/(90*(N + 2)**2)",
+      "N2": "1/12",
+      "source": "v498_work/contact_prop_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "AC_VHB",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(589*N**2 + 692*N + 708)/(360*(N + 2)**2)",
+      "N2": "59/120",
+      "source": "v498_work/contact_prop_certificate.json"
+    },
+    {
+      "group": "contact",
+      "term": "ABC",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(2*N**4 + 416*N**3 + 3757*N**2 + 5918*N + 236)/(540*(N + 2)**2)",
+      "N2": "-59/540",
+      "source": "v500_work/bc_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "ABC",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(952*N**3 + 8837*N**2 + 14122*N + 708)/(540*(N + 2)**2)",
+      "N2": "59/180",
+      "source": "v500_work/bc_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "ABC",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(4*N**4 + 572*N**3 + 4655*N**2 + 4262*N - 4468)/(1080*(N + 2)**2)",
+      "N2": "1117/1080",
+      "source": "v500_work/bc_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "ABC",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(3860*N**3 + 35685*N**2 + 57374*N + 3312)/(2160*(N + 2)**2)",
+      "N2": "23/60",
+      "source": "v500_work/bc_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BCQ",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(86*N**3 + 2067*N**2 + 6906*N + 6684)/(540*(N + 2)**2)",
+      "N2": "557/180",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BCQ",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(2*N**3 + 5593*N**2 + 20434*N + 20092)/(1080*(N + 2)**2)",
+      "N2": "5023/1080",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BCQ",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(215*N**3 + 3562*N**2 + 9992*N + 7916)/(540*(N + 2)**2)",
+      "N2": "-1979/540",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BCQ",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(894*N**3 + 13487*N**2 + 37146*N + 29136)/(2160*(N + 2)**2)",
+      "N2": "-607/180",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "CBQ",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(32*N**3 - 333*N**2 + 384*N + 1996)/(540*(N + 2)**2)",
+      "N2": "499/540",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "CBQ",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(236*N**3 - 757*N**2 - 5432*N - 5540)/(1080*(N + 2)**2)",
+      "N2": "277/216",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "CBQ",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(118*N**3 + 57*N**2 + 2424*N + 5244)/(540*(N + 2)**2)",
+      "N2": "-437/180",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "CBQ",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(532*N**3 - 713*N**2 + 7166*N + 20016)/(2160*(N + 2)**2)",
+      "N2": "-139/60",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BQC",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(41*N**3 + 1433*N**2 + 4936*N + 4508)/(540*(N + 2)**2)",
+      "N2": "-1127/540",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BQC",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(33*N**3 - 619*N**2 - 2236*N - 1676)/(1080*(N + 2)**2)",
+      "N2": "-419/1080",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BQC",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(39*N**3 + 1463*N**2 + 4934*N + 4356)/(270*(N + 2)**2)",
+      "N2": "121/30",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "contact",
+      "term": "BQC",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(361*N**3 + 12909*N**2 + 43234*N + 37928)/(2160*(N + 2)**2)",
+      "N2": "4741/1080",
+      "source": "v502_work/four_prop_composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "V2Q3",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(3*N**3 - 54*N**2 - 274*N - 276)/(90*(N + 2)**2)",
+      "N2": "-23/30",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "V3Q2",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(7*N**2 + 214*N - 80)/(90*(N + 2)**2)",
+      "N2": "2/9",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "V2Q3",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(5*N**3 + 170*N**2 + 1190*N + 1644)/(90*(N + 2)**2)",
+      "N2": "137/30",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "V3Q2",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(3*N**3 - 35*N**2 - 706*N - 192)/(90*(N + 2)**2)",
+      "N2": "8/15",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "V2Q3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(3*N**3 - 194*N**2 - 966*N - 1100)/(180*(N + 2)**2)",
+      "N2": "-55/36",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "V3Q2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(5*N**3 - 62*N**2 - 670*N - 956)/(180*(N + 2)**2)",
+      "N2": "239/180",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "V2Q3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(5*N**3 + 186*N**2 + 1290*N + 1764)/(90*(N + 2)**2)",
+      "N2": "49/10",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "V3Q2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(13*N**3 - 272*N**2 - 3786*N - 1772)/(360*(N + 2)**2)",
+      "N2": "443/360",
+      "source": "v503_work/certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A2V3",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(20*N**3 - 195*N**2 - 596*N - 492)/(180*(N + 2)**2)",
+      "N2": "41/60",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A2V3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(62*N**3 - 1191*N**2 - 4236*N - 3692)/(360*(N + 2)**2)",
+      "N2": "923/360",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A2V3",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(94*N**3 + 279*N**2 + 632*N + 780)/(180*(N + 2)**2)",
+      "N2": "13/12",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A2V3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(187*N**3 + 773*N**2 + 2014*N + 2192)/(360*(N + 2)**2)",
+      "N2": "137/90",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A3V2",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(14*N**3 + 475*N**2 + 856*N + 84)/(180*(N + 2)**2)",
+      "N2": "-7/60",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A3V2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(34*N**3 + 67*N**2 - 996*N - 1668)/(360*(N + 2)**2)",
+      "N2": "139/120",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A3V2",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(28*N**3 + 711*N**2 + 1416*N + 292)/(180*(N + 2)**2)",
+      "N2": "73/180",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "BHQ_A3V2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(56*N**3 + 1633*N**2 + 3486*N + 1048)/(360*(N + 2)**2)",
+      "N2": "131/180",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A2V3",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(24*N**3 + 43*N**2 + 102*N - 16)/(90*(N + 2)**2)",
+      "N2": "-2/45",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A2V3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(43*N**3 + 40*N**2 - 1002*N - 1772)/(180*(N + 2)**2)",
+      "N2": "-443/180",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A2V3",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(75*N**3 + 305*N**2 + 913*N + 678)/(90*(N + 2)**2)",
+      "N2": "-113/60",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A2V3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(149*N**3 + 625*N**2 + 2092*N + 1724)/(180*(N + 2)**2)",
+      "N2": "-431/180",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A3V2",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(24*N**3 + 105*N**2 + 382*N + 520)/(90*(N + 2)**2)",
+      "N2": "13/9",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A3V2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(48*N**3 + 113*N**2 + 590*N + 1096)/(180*(N + 2)**2)",
+      "N2": "137/90",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A3V2",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(75*N**3 + 336*N**2 + 799*N + 806)/(90*(N + 2)**2)",
+      "N2": "-403/180",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HBQ_A3V2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(297*N**3 + 1319*N**2 + 3262*N + 3400)/(360*(N + 2)**2)",
+      "N2": "-85/36",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A2V3",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(26*N**3 + 207*N**2 + 60*N + 100)/(90*(N + 2)**2)",
+      "N2": "-5/18",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A2V3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(10*N**3 - 107*N**2 - 586*N - 440)/(60*(N + 2)**2)",
+      "N2": "11/6",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A2V3",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(86*N**3 + 395*N**2 - 2022*N - 3520)/(180*(N + 2)**2)",
+      "N2": "-44/9",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A2V3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(177*N**3 + 1060*N**2 - 3376*N - 6552)/(360*(N + 2)**2)",
+      "N2": "-91/20",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A3V2",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(10*N**3 - 133*N**2 - 508*N - 628)/(90*(N + 2)**2)",
+      "N2": "157/90",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A3V2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(26*N**3 - 923*N**2 - 3372*N - 3308)/(180*(N + 2)**2)",
+      "N2": "827/180",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A3V2",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(82*N**3 + 365*N**2 + 858*N + 768)/(180*(N + 2)**2)",
+      "N2": "16/15",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "HQB_A3V2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(328*N**3 + 1943*N**2 + 4970*N + 4280)/(720*(N + 2)**2)",
+      "N2": "107/72",
+      "source": "v503_work/composition.json"
+    },
+    {
+      "group": "metric",
+      "term": "AHB_VC",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**3/(2*N + 4)",
+      "N2": "0",
+      "source": "v504_work/ahb_certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "AHB_VC",
+      "background": "original",
+      "probe": 1,
+      "R": "N**3/(N + 2)",
+      "N2": "0",
+      "source": "v504_work/ahb_certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "AHB_VC",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**3/(4*N + 8)",
+      "N2": "0",
+      "source": "v504_work/ahb_certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "AHB_VC",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**3/(N + 2)",
+      "N2": "0",
+      "source": "v504_work/ahb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "RH_B_VC",
+      "background": "original",
+      "probe": 0,
+      "R": "0",
+      "N2": "0",
+      "source": "v504_work/derivation.md T1833"
+    },
+    {
+      "group": "ghost",
+      "term": "RH_B_VC",
+      "background": "original",
+      "probe": 1,
+      "R": "0",
+      "N2": "0",
+      "source": "v504_work/derivation.md T1833"
+    },
+    {
+      "group": "ghost",
+      "term": "RH_B_VC",
+      "background": "mixed",
+      "probe": 0,
+      "R": "0",
+      "N2": "0",
+      "source": "v504_work/derivation.md T1833"
+    },
+    {
+      "group": "ghost",
+      "term": "RH_B_VC",
+      "background": "mixed",
+      "probe": 1,
+      "R": "0",
+      "N2": "0",
+      "source": "v504_work/derivation.md T1833"
+    },
+    {
+      "group": "metric",
+      "term": "VBC",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(5*N**4 - 121*N**3 - 1108*N**2 - 818*N + 1868)/(135*(N + 2)**2)",
+      "N2": "467/135",
+      "source": "v505_work/metric_certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "VBC",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(5*N**4 - 608*N**3 - 4590*N**2 - 1402*N + 10732)/(270*(N + 2)**2)",
+      "N2": "-2683/270",
+      "source": "v505_work/metric_certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "VBC",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(20*N**4 - 674*N**3 - 5927*N**2 - 8104*N + 2268)/(540*(N + 2)**2)",
+      "N2": "21/20",
+      "source": "v505_work/metric_certificate.json"
+    },
+    {
+      "group": "metric",
+      "term": "VBC",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(40*N**4 - 4788*N**3 - 35967*N**2 - 8862*N + 88160)/(2160*(N + 2)**2)",
+      "N2": "-551/54",
+      "source": "v505_work/metric_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "VBC",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(2*N**2 + 189*N + 1758)/(1080*N + 2160)",
+      "N2": "293/360",
+      "source": "v505_work/ghost_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "VBC",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(134*N**2 - 567*N - 6402)/(1080*N + 2160)",
+      "N2": "-1067/360",
+      "source": "v505_work/ghost_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "VBC",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(110*N**2 - 367*N - 746)/(2160*N + 4320)",
+      "N2": "-373/2160",
+      "source": "v505_work/ghost_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "VBC",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(343*N**2 - 1033*N - 13598)/(2160*N + 4320)",
+      "N2": "-6799/2160",
+      "source": "v505_work/ghost_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J2V3",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(3*N**2 - 49*N + 219)/(630*N + 1260)",
+      "N2": "73/420",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J2V3",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(2*N**2 + 15*N + 195)/(90*N + 180)",
+      "N2": "-13/12",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J3V2",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(9*N**2 + 7*N - 330)/(2520*N + 5040)",
+      "N2": "-11/168",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J3V2",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(5*N**2 + 63*N + 358)/(840*N + 1680)",
+      "N2": "-179/840",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J2V3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(24*N**2 - 161*N - 1004)/(2520*N + 5040)",
+      "N2": "251/1260",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J2V3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(29*N**2 + 154*N + 2679)/(1260*N + 2520)",
+      "N2": "-893/840",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J3V2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(9*N**2 + 539*N + 702)/(5040*N + 10080)",
+      "N2": "39/560",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "J3V2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(27*N**2 + 231*N + 1622)/(5040*N + 10080)",
+      "N2": "-811/5040",
+      "source": "v505_work/jb_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X2V3",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(270*N**2 + 1855*N - 2954)/(15120*N + 30240)",
+      "N2": "-211/2160",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X3V2",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(3*N**2 - 1111*N + 1130)/(20160*N + 40320)",
+      "N2": "-113/4032",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X2V3",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(77*N**2 - 447*N - 5090)/(7560*N + 15120)",
+      "N2": "509/1512",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X3V2",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(53*N**2 - 2804*N + 3380)/(20160*N + 40320)",
+      "N2": "169/2016",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X2V3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(60*N**3 + 1126*N**2 + 3593*N - 9038)/(30240*N + 60480)",
+      "N2": "-4519/30240",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X3V2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(157*N**2 + 661*N - 870)/(40320*N + 80640)",
+      "N2": "-29/2688",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X2V3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(3*N**3 - 122*N**2 + 784*N + 10074)/(15120*N + 30240)",
+      "N2": "1679/5040",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "BHQ_X3V2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(33*N**2 - 3166*N + 3188)/(20160*N + 40320)",
+      "N2": "797/10080",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X2V3",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(N + 31)/(45*N + 90)",
+      "N2": "31/90",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X3V2",
+      "background": "original",
+      "probe": 0,
+      "R": "11*N**2/(45*N + 90)",
+      "N2": "11/90",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X2V3",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(4*N - 55)/(45*N + 90)",
+      "N2": "-11/18",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X3V2",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(9*N - 46)/(90*N + 180)",
+      "N2": "-23/90",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X2V3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(6*N + 61)/(90*N + 180)",
+      "N2": "61/180",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X3V2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "N**2*(9*N + 59)/(90*N + 180)",
+      "N2": "59/180",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X2V3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(20*N - 203)/(180*N + 360)",
+      "N2": "-203/360",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HBQ_X3V2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(39*N - 170)/(360*N + 720)",
+      "N2": "-17/72",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X2V3",
+      "background": "original",
+      "probe": 0,
+      "R": "N**2*(21*N**3 - 434*N**2 - 102*N + 788)/(10080*N + 20160)",
+      "N2": "197/5040",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X3V2",
+      "background": "original",
+      "probe": 0,
+      "R": "-N**2*(3*N**3 + 620*N**2 - 65*N - 1034)/(10080*N + 20160)",
+      "N2": "517/10080",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X2V3",
+      "background": "original",
+      "probe": 1,
+      "R": "-N**2*(21*N**3 - 5488*N**2 - 7718*N + 11804)/(30240*N + 60480)",
+      "N2": "-2951/15120",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X3V2",
+      "background": "original",
+      "probe": 1,
+      "R": "N**2*(15*N**3 + 4922*N**2 + 3734*N - 20040)/(30240*N + 60480)",
+      "N2": "-167/504",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X2V3",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(15*N**3 + 1580*N**2 + 3666*N - 9988)/(20160*N + 40320)",
+      "N2": "2497/10080",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X3V2",
+      "background": "mixed",
+      "probe": 0,
+      "R": "-N**2*(3*N**3 + 2012*N**2 + 967*N - 6490)/(20160*N + 40320)",
+      "N2": "649/4032",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X2V3",
+      "background": "mixed",
+      "probe": 1,
+      "R": "-N**2*(63*N**3 - 10439*N**2 - 12630*N + 13280)/(60480*N + 120960)",
+      "N2": "-83/756",
+      "source": "v505_work/four_certificate.json"
+    },
+    {
+      "group": "ghost",
+      "term": "HQB_X3V2",
+      "background": "mixed",
+      "probe": 1,
+      "R": "N**2*(27*N**3 + 9343*N**2 + 5254*N - 40500)/(60480*N + 120960)",
+      "N2": "-75/224",
+      "source": "v505_work/four_certificate.json"
+    }
+  ],
+  "totals": [
+    {
+      "probe": 0,
+      "background": "original",
+      "parts": {
+        "single": {
+          "R": "-N**2*(65*N**3 - 3299*N**2 - 26784*N - 3360)/(2160*(N + 2))",
+          "N2": "7/9"
+        },
+        "metric": {
+          "R": "N**2*(5*N**3 - 134*N**2 - 1098*N + 1714)/(135*(N + 2))",
+          "N2": "857/135"
+        },
+        "ghost": {
+          "R": "N**2*(108*N**3 - 4637*N**2 + 17923*N + 163726)/(60480*(N + 2))",
+          "N2": "81863/60480"
+        },
+        "contact": {
+          "R": "-N**2*(2*N**3 + 427*N**2 + 3746*N - 1360)/(540*(N + 2))",
+          "N2": "34/27"
+        },
+        "double": {
+          "R": "N**2*(2124*N**3 - 112493*N**2 - 893533*N + 1083918)/(60480*(N + 2))",
+          "N2": "180653/20160"
+        },
+        "curved": {
+          "R": "N**2*(304*N**3 - 20121*N**2 - 143581*N + 1177998)/(60480*(N + 2))",
+          "N2": "196333/20160"
+        },
+        "historical_partial": {
+          "R": "-N**2*(73*N**4 - 1397*N**3 - 10854*N**2 - 37776*N - 42560)/(2160*(N + 2)**2)",
+          "N2": "133/27"
+        }
+      }
+    },
+    {
+      "probe": 0,
+      "background": "mixed",
+      "parts": {
+        "single": {
+          "R": "-N**2*(95*N**3 - 10157*N**2 - 67692*N - 7936)/(4320*(N + 2))",
+          "N2": "124/135"
+        },
+        "metric": {
+          "R": "N**2*(20*N**3 - 759*N**2 + 937*N + 10866)/(540*(N + 2))",
+          "N2": "1811/180"
+        },
+        "ghost": {
+          "R": "N**2*(132*N**3 - 11353*N**2 + 8829*N + 244650)/(120960*(N + 2))",
+          "N2": "1165/1152"
+        },
+        "contact": {
+          "R": "-N**2*(19*N**3 + 1274*N**2 - 690*N - 14748)/(1080*(N + 2))",
+          "N2": "1229/180"
+        },
+        "double": {
+          "R": "N**2*(2484*N**3 - 324057*N**2 + 295997*N + 4330410)/(120960*(N + 2))",
+          "N2": "20621/1152"
+        },
+        "curved": {
+          "R": "-N**2*(176*N**3 + 39661*N**2 - 2191373*N - 4552618)/(120960*(N + 2))",
+          "N2": "325187/17280"
+        },
+        "historical_partial": {
+          "R": "-N**2*(171*N**4 - 4359*N**3 - 123342*N**2 - 374584*N - 289568)/(4320*(N + 2)**2)",
+          "N2": "9049/540"
+        }
+      }
+    },
+    {
+      "probe": 1,
+      "background": "original",
+      "parts": {
+        "single": {
+          "R": "N**2*(23*N**3 - 7817*N**2 - 61528*N - 25264)/(2160*(N + 2))",
+          "N2": "-1579/270"
+        },
+        "metric": {
+          "R": "-N**2*(5*N**3 - 609*N**2 - 4959*N + 6098)/(270*(N + 2))",
+          "N2": "-3049/270"
+        },
+        "ghost": {
+          "R": "-N**2*(12*N**3 - 26163*N**2 + 16876*N + 632988)/(60480*(N + 2))",
+          "N2": "-5861/1120"
+        },
+        "contact": {
+          "R": "7*N**2*(111*N**2 + 1063*N - 124)/(540*(N + 2))",
+          "N2": "-217/270"
+        },
+        "double": {
+          "R": "-N**2*(1132*N**3 - 249603*N**2 - 1927332*N + 2096156)/(60480*(N + 2))",
+          "N2": "-524039/30240"
+        },
+        "curved": {
+          "R": "-N**2*(488*N**3 - 30727*N**2 - 204548*N + 2803548)/(60480*(N + 2))",
+          "N2": "-233629/10080"
+        },
+        "historical_partial": {
+          "R": "N**2*(23*N**4 - 4735*N**3 - 28486*N**2 - 72920*N - 69184)/(2160*(N + 2)**2)",
+          "N2": "-1081/135"
+        }
+      }
+    },
+    {
+      "probe": 1,
+      "background": "mixed",
+      "parts": {
+        "single": {
+          "R": "N**2*(177*N**3 - 38186*N**2 - 307357*N - 133204)/(10800*(N + 2))",
+          "N2": "-33301/5400"
+        },
+        "metric": {
+          "R": "-N**2*(20*N**3 - 2422*N**2 - 22873*N + 20828)/(1080*(N + 2))",
+          "N2": "-5207/540"
+        },
+        "ghost": {
+          "R": "-N**2*(24*N**3 - 27281*N**2 + 14294*N + 629488)/(60480*(N + 2))",
+          "N2": "-39343/7560"
+        },
+        "contact": {
+          "R": "-N**2*(18*N**3 - 3029*N**2 - 33616*N - 2868)/(2160*(N + 2))",
+          "N2": "239/360"
+        },
+        "double": {
+          "R": "-N**2*(1648*N**3 - 247725*N**2 - 2207842*N + 1715552)/(60480*(N + 2))",
+          "N2": "-53611/3780"
+        },
+        "curved": {
+          "R": "-N**2*(3284*N**3 - 169417*N**2 - 2433214*N + 12307472)/(302400*(N + 2))",
+          "N2": "-769217/37800"
+        },
+        "historical_partial": {
+          "R": "N**2*(87*N**4 - 22987*N**3 - 88024*N**2 - 192548*N - 213488)/(10800*(N + 2)**2)",
+          "N2": "-13343/2700"
+        }
+      }
+    }
+  ],
+  "differences": [
+    {
+      "probe": 0,
+      "parts": {
+        "single": {
+          "R": "N**2*(35*N**3 + 3559*N**2 + 14124*N + 1216)/(4320*(N + 2))",
+          "N2": "19/135",
+          "Laurent": "2014/6075"
+        },
+        "metric": {
+          "R": "-N**2*(223*N**2 - 5329*N - 4010)/(540*(N + 2))",
+          "N2": "401/108",
+          "Laurent": "21253/2430"
+        },
+        "ghost": {
+          "R": "-N**2*(84*N**3 + 2079*N**2 + 27017*N + 82802)/(120960*(N + 2))",
+          "N2": "-41401/120960",
+          "Laurent": "-2194253/2721600"
+        },
+        "contact": {
+          "R": "-N**2*(15*N**3 + 420*N**2 - 8182*N - 12028)/(1080*(N + 2))",
+          "N2": "3007/540",
+          "Laurent": "159371/12150"
+        },
+        "double": {
+          "R": "-N**2*(1764*N**3 + 99071*N**2 - 2083063*N - 2162574)/(120960*(N + 2))",
+          "N2": "120143/13440",
+          "Laurent": "6367579/302400"
+        },
+        "curved": {
+          "R": "-N**2*(784*N**3 - 581*N**2 - 2478535*N - 2196622)/(120960*(N + 2))",
+          "N2": "1098311/120960",
+          "Laurent": "58210483/2721600"
+        },
+        "historical_partial": {
+          "R": "-N**2*(25*N**3 - 1615*N**2 - 98404*N - 102224)/(4320*(N + 2))",
+          "N2": "6389/540",
+          "Laurent": "338617/12150"
+        }
+      }
+    },
+    {
+      "probe": 1,
+      "parts": {
+        "single": {
+          "R": "N**2*(62*N**3 + 899*N**2 + 283*N - 6884)/(10800*(N + 2))",
+          "N2": "-1721/5400",
+          "Laurent": "-91213/121500"
+        },
+        "metric": {
+          "R": "-N**2*(14*N**2 - 3037*N - 3564)/(1080*(N + 2))",
+          "N2": "33/20",
+          "Laurent": "583/150"
+        },
+        "ghost": {
+          "R": "-N**2*(6*N**3 - 559*N**2 - 1291*N - 1750)/(30240*(N + 2))",
+          "N2": "25/864",
+          "Laurent": "265/3888"
+        },
+        "contact": {
+          "R": "-N**2*(18*N**3 + 79*N**2 - 3852*N - 6340)/(2160*(N + 2))",
+          "N2": "317/216",
+          "Laurent": "16801/4860"
+        },
+        "double": {
+          "R": "-N**2*(258*N**3 + 939*N**2 - 140255*N - 190302)/(30240*(N + 2))",
+          "N2": "4531/1440",
+          "Laurent": "240143/32400"
+        },
+        "curved": {
+          "R": "-N**2*(422*N**3 - 7891*N**2 - 705237*N - 855134)/(151200*(N + 2))",
+          "N2": "61081/21600",
+          "Laurent": "3237293/486000"
+        },
+        "historical_partial": {
+          "R": "-N**2*(14*N**3 - 372*N**2 - 26459*N - 33108)/(5400*(N + 2))",
+          "N2": "2759/900",
+          "Laurent": "146227/20250"
+        }
+      }
+    }
+  ],
+  "scope": "All specified curved single and double rho terms, not complete BV; flat xi7 excluded here (already accounted separately V481)."
+}
