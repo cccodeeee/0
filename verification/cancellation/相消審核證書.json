@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "counts": {
+    "Smith two-sided": 35712,
+    "target deficit": 1150,
+    "sharp target deficit": 4,
+    "blind kernel arbitrary cancellation": 60,
+    "algebraic polynomial bound": 897,
+    "lifted i": 1,
+    "units": 1,
+    "unique next digit": 192,
+    "zero fiber": 3,
+    "branch isometry": 480,
+    "distance equality": 240,
+    "adaptive raw comparison": 12,
+    "confluent determinant": 1,
+    "block nonzero": 256,
+    "isometry alone cannot imply sublinear pointwise bound": 1,
+    "sharp target certificate general": 25296,
+    "sharp target witness general": 1216,
+    "nonlinear ideal bound": 1800,
+    "nonlinear sharpness": 18,
+    "Gaussian factor A": 1,
+    "Gaussian factor B": 1,
+    "Gaussian valuation factor pattern": 40,
+    "digit criterion": 3000,
+    "prefix gap exact": 169,
+    "elimination obstruction": 12,
+    "denominator factor control": 12,
+    "U01 rank-defect identity": 243,
+    "U02 derivative cutoff": 36,
+    "U02 derivative boundary": 8,
+    "U03 invariant control": 18,
+    "V579 one-loop mixed identity": 1,
+    "V580 bracket quotient": 1,
+    "V272 arithmetic correction": 1
+  },
+  "total": 70883,
+  "roots": {
+    "0": {
+      "mod13": 6,
+      "mod13^64": "169027249103838112419226448697029772846972831531466105222059503754673574",
+      "n_mod13": 7
+    },
+    "4": {
+      "mod13": 5,
+      "mod13^64": "175418425059036841213929110830349034948486296047501087997421298702045805",
+      "n_mod13": 12
+    },
+    "8": {
+      "mod13": 7,
+      "mod13^64": "118587139593837434403686009618343363231068077304362601309490855447147167",
+      "n_mod13": 1
+    }
+  },
+  "observation_det_mod13": 2,
+  "scope": "finite exact arithmetic checks; proofs supplied separately; no global Skolem bound or independent loop integration",
+  "v580_bracket_quotient": [
+    "1/18",
+    "-1/48"
+  ]
+}

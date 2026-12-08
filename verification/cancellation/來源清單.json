@@ -1,0 +1,34 @@
+{
+  "zero": {
+    "archive": "zero_v580_full.zip",
+    "entries": 32015,
+    "archive_bytes": 240034023,
+    "cumulative": "zero_引力統一研究庫_V580.md",
+    "bytes": 931831,
+    "sha256": "0346d4c94ea8dc0e9e6aa802417d8340d5f008eda335ecc7b4de32646aedf6a1",
+    "git_blob_sha": "5451f048c037c9eb743fc9e8c895b3429d54207e",
+    "lines": 7563,
+    "head": [
+      "# 零｜原創候選證明與方法論總紀錄",
+      "",
+      "更新：2026-12-08　版本：5.80（Z-001–1960；統一研究庫 v5.80）"
+    ],
+    "new_derivations_and_audits": 92
+  },
+  "zzero": {
+    "archive": "zzero_v576_full(1).zip",
+    "entries": 24298,
+    "archive_bytes": 215806666,
+    "cumulative": "zzero_引力統一研究庫_V576.md",
+    "bytes": 932149,
+    "sha256": "3f4f4377fa848985b2f4347bf3718616d1d55c2a428af8d2aec8bb89c3e63494",
+    "git_blob_sha": "2ecb88928e04c1aee4e31b6465b5ab2781730a2b",
+    "lines": 7670,
+    "head": [
+      "# 零｜原創候選證明與方法論總紀錄",
+      "",
+      "更新：2026-12-08　版本：5.76（Z-001–1936；統一研究庫 v5.76）"
+    ],
+    "new_derivations_and_audits": 84
+  }
+}
