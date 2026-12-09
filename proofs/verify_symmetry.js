@@ -14,3 +14,15 @@ for(let a=1;a<128;a++)for(let b=1;b<128;b++){let A=[],B=[];for(let i=0;i<7;i++){
 for(let a=0;a<4;a++)for(let b=0;b<8;b++)for(let c=0;c<32;c++){let is=n=>!!((a&(1<<(n%2)))||(b&(1<<(n%3)))||(c&(1<<(n%5))));let cover=Array.from({length:30},(_,n)=>is(n)).every(Boolean);ck(cover===Array.from({length:90},(_,n)=>is(n)).every(Boolean),"cover")}
 for(let B=2;B<=9;B++)for(let L=1;L<=4;L++){let b=BigInt(B),Lx=BigInt(L),P=b**Lx-1n;for(let w=0n;w<b**Lx;w++){let T=w*(1n+b**Lx+b**(2n*Lx));ck((P*T+w)%(b**(3n*Lx))===0n,"periodic")}}
 console.log(JSON.stringify({counts:C,total:Object.values(C).reduce((a,b)=>a+b,0),subspacesF2_3:sub.length},null,2));
+
+
+let count=0;let intervals=[];for(let a=-2;a<=2;a++)for(let b=a;b<=2;b++)intervals.push([a,b]);
+for(const A of intervals)for(const B of intervals)for(const C of intervals)for(const T of intervals){
+ let I=[A,B,C],full=I.map(([l,u])=>Array.from({length:u-l+1},(_,i)=>l+i));
+ for(let i=0;i<3;i++){
+ let obs=new Set();for(const a of full[0])for(const b of full[1])for(const c of full[2])if(a+b+c>=T[0]&&a+b+c<=T[1])obs.add([a,b,c][i]);
+ let lo=Math.max(I[i][0],T[0]-I.reduce((s,x,j)=>s+(i===j?0:x[1]),0));
+ let hi=Math.min(I[i][1],T[1]-I.reduce((s,x,j)=>s+(i===j?0:x[0]),0));
+ let pred=full[i].filter(x=>x>=lo&&x<=hi);if(pred.length!==obs.size||pred.some(x=>!obs.has(x)))throw Error("support");count++;
+ }}
+console.log(JSON.stringify({intervals:intervals.length,cases:intervals.length**4,assertions:count}));

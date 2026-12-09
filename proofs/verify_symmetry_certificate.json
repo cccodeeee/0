@@ -8,5 +8,11 @@
     "periodic": 17684
   },
   "total": 246642,
-  "subspacesF2_3": 16
+  "subspacesF2_3": 16,
+  "twoSidedSupport": {
+    "intervals": 15,
+    "cases": 50625,
+    "assertions": 151875
+  },
+  "grandTotal": 398517
 }
