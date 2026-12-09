@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "lattice": 6561,
+    "witness": 1604,
+    "orbit": 129,
+    "block": 1
+  },
+  "total": 8295,
+  "distinctNormalMonomials": 2465,
+  "det": [
+    "-1048320",
+    "0"
+  ],
+  "scope": "finite exact controls only"
+}
