@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "scale": 15309,
+    "norm": 512,
+    "congruence": 128,
+    "quotient": 640,
+    "extension": 4500,
+    "diagonal": 120,
+    "additional": 512
+  },
+  "total": 21721,
+  "scope": "finite controls only; n=4..512; synthetic quotient and digit extension tests"
+}
