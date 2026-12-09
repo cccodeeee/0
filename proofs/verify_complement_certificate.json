@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "decomposition": 258,
+    "unit": 258,
+    "bound": 381,
+    "negative": 20
+  },
+  "total": 917,
+  "max13": 2,
+  "deep5": 0,
+  "scope": "finite controls; exact boundary equality remains possible abstractly; no Skolem solution claimed"
+}
