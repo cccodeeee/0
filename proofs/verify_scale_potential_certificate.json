@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "potential": 1905,
+    "cycle": 4096,
+    "integral": 7740,
+    "lag": 1
+  },
+  "total": 13742,
+  "scope": "4096 directed 3-vertex graphs, absent or -1/0/1 edges, all simple cycles checked; 3D lag counterexample"
+}
