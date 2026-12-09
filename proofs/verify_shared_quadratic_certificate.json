@@ -1,0 +1,23 @@
+{
+  "first": {
+    "counts": {
+      "productMinimum": 1586,
+      "quotient": 31720,
+      "restriction": 31720,
+      "precision": 2,
+      "pointTrap": 1
+    },
+    "total": 65029,
+    "scope": "all quadratic forms in 3 variables over F2,F3, in 2 variables over Z/4,Z/9; shortest product sums vs all free direct-summand charts; 80 sampled homogeneous quadratic relation modules, all targets; precision and pointwise trap controls"
+  },
+  "second": {
+    "counts": {
+      "common": 4096,
+      "single": 4096,
+      "span": 4096
+    },
+    "total": 12288,
+    "scope": "all 4096 pairs of ternary quadratic forms over F2, shortest shared product BFS vs all common zero subspaces, separate and output-span bounds"
+  },
+  "total": 77317
+}
