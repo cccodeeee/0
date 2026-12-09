@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "complement": 512,
+    "relation": 1088,
+    "annihilator": 528,
+    "degree": 225806,
+    "cover": 1024,
+    "periodic": 17684
+  },
+  "total": 246642,
+  "subspacesF2_3": 16
+}
