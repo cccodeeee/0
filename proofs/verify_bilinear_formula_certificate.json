@@ -1,0 +1,24 @@
+{
+  "first": {
+    "counts": {
+      "scalarRank": 353,
+      "precisionCost": 353,
+      "imageLength": 353,
+      "sharedRank": 222,
+      "sliceBound": 222,
+      "complex": 1
+    },
+    "total": 1504,
+    "scope": "all 2x2 matrices over F2,F3,Z/4; shortest rank-one sums and weighted precision costs; all 2x2x2 tensors over F2,F3 BFS, slice-space comparison for all dimension <=2 spaces"
+  },
+  "second": {
+    "counts": {
+      "lift": 46080,
+      "identity": 374400,
+      "obstruction": 174
+    },
+    "total": 420654,
+    "scope": "180 sampled fixed decompositions of length 1 or 2, over Z/2^k, k=1,2,3, exhaustive binary corrections vs linearized coefficient image"
+  },
+  "total": 422158
+}
