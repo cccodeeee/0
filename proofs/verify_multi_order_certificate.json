@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "closure": 4800,
+    "length": 4800,
+    "annihilator": 4800,
+    "minimal": 4800,
+    "depth": 5696,
+    "plateau": 1
+  },
+  "total": 24897,
+  "maxSteps": {
+    "2": 2,
+    "4": 2,
+    "8": 2
+  },
+  "scope": "4096 exhaustive triples over F2, 512 deterministic sampled triples over Z/4, 192 over Z/8; dimension 2; finite tests only"
+}
