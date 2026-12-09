@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "restricted": 16000,
+    "partition": 997,
+    "weighted": 497,
+    "precision": 500,
+    "physical": 2
+  },
+  "total": 17996,
+  "scope": "500 sampled module triples with 5 target candidates, all 32 subsets; 500 mixed precision input tests; exact physical 3x3 coefficient checks"
+}
