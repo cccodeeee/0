@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "gain": 46080,
+    "single": 720,
+    "shared": 360,
+    "weighted": 360,
+    "feasibility": 360,
+    "x3c": 200,
+    "complement": 1
+  },
+  "total": 48081,
+  "scope": "360 sampled field systems, 6 arbitrary candidates, exhaustive subsets vs nuisance-basis reduction (single/shared/weighted); 200 X3C finite controls over F2; one complementarity control"
+}
