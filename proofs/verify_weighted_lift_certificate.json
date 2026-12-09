@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "basis": 24,
+    "ideal": 3120,
+    "pullback": 576,
+    "eval": 2880,
+    "compose": 576,
+    "upper": 288,
+    "resource": 82
+  },
+  "total": 7546,
+  "scope": "weighted Laurent polynomial quotient over Z/p^h, p=2,3, h=2..5, 3 weight pairs; 576 sampled map pairs; weighted degree and resource controls"
+}
