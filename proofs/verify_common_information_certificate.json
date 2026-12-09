@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "intersection": 240,
+    "defect": 240,
+    "length": 240,
+    "closure": 240,
+    "target": 240,
+    "example": 13
+  },
+  "total": 1213,
+  "scope": "240 sampled pairs of row modules over Z/4,Z/8,Z/9, exact element enumeration; reduction defect and common invariant core; 13 line examples"
+}
