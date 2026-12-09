@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "kernel": 31320,
+    "transition": 205212,
+    "capacity": 900,
+    "coordinate": 1800,
+    "rectangle": 10466,
+    "dp": 80
+  },
+  "total": 249778,
+  "scope": "300 sampled 3-stage modular systems, independent fresh inputs, exact state enumeration; 80 finite-field reacquisition models, DP vs full schedules"
+}
