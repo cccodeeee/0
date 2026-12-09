@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "individual": 1260,
+    "common": 1260,
+    "targetOnly": 1260,
+    "monotone": 1260,
+    "three": 2,
+    "precision": 2320,
+    "threshold": 500,
+    "scaledCriterion": 1160
+  },
+  "total": 9022,
+  "scope": "460 sampled 2D module triples over F2,F3,Z/4,Z/8,Z/9, shared rows and scaled targets; F2 three-line obstruction; 140 diagonal precision models with exhaustive input-fiber tests"
+}
