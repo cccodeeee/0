@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "invariant": 22180,
+    "descent": 2572,
+    "orbit": 22180,
+    "stop": 360,
+    "decoder": 12,
+    "shear": 14,
+    "relation": 15
+  },
+  "total": 47333,
+  "scope": "360 sampled two-map systems, all polynomials in small formal degree windows; independently enumerate forward orbits; exact nonlinear involution and shear identities in finite fields"
+}
