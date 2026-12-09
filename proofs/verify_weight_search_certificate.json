@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "scc": 1296,
+    "leastWeight": 2047,
+    "feasibility": 2000,
+    "minCost": 233,
+    "capacity": 9,
+    "tradeoff": 1
+  },
+  "total": 5586,
+  "scope": "1296 exhaustive zero-order 2-variable systems; 400 sampled 2-variable systems, c=0..4; exact Fourier-Motzkin feasibility vs bounded integer enumeration; 9 one-variable capacity profile cases"
+}
