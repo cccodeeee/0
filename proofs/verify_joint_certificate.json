@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "counts": {
+    "gaussian": 2305,
+    "height": 3283,
+    "isometry": 50338,
+    "roots": 164,
+    "crt": 120,
+    "generic": 801,
+    "negative": 5
+  },
+  "total": 57016,
+  "n_range": "0..256",
+  "small": [
+    12,
+    49,
+    374,
+    6003,
+    21520,
+    150773
+  ],
+  "roots": [
+    {
+      "p": 5,
+      "r": 0,
+      "L": 4,
+      "modulus": "95367431640625",
+      "root": "29458465214946",
+      "first": 1
+    },
+    {
+      "p": 13,
+      "r": 0,
+      "L": 12,
+      "modulus": "19004963774880799438801",
+      "root": "17324117576107866385465",
+      "first": 6
+    },
+    {
+      "p": 13,
+      "r": 4,
+      "L": 12,
+      "modulus": "19004963774880799438801",
+      "root": "3048968557724826614883",
+      "first": 5
+    },
+    {
+      "p": 13,
+      "r": 8,
+      "L": 12,
+      "modulus": "19004963774880799438801",
+      "root": "11377405591385742549908",
+      "first": 7
+    }
+  ],
+  "maxObservedValuations5and13": [
+    3,
+    2
+  ],
+  "minSlack13optimized": 0,
+  "scope": "finite controls; global Skolem bound OPEN"
+}
