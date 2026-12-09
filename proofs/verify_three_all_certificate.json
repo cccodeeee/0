@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "nineGrid": 4608,
+    "scalar": 81,
+    "duality": 262144,
+    "associativity": 512,
+    "phase": 16641,
+    "gram": 6016
+  },
+  "total": 290002,
+  "table": [
+    [
+      512,
+      1,
+      1
+    ],
+    [
+      0,
+      511,
+      1
+    ],
+    [
+      0,
+      0,
+      6
+    ]
+  ],
+  "order": "A_A,A_M,A_G",
+  "scope": "finite controls only"
+}
