@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "central": 1284,
+    "intertwine": 1284,
+    "square": 1284,
+    "block": 1284,
+    "rank": 1284,
+    "quotient": 27620,
+    "words": 10272,
+    "three": 2,
+    "algebra": 20544,
+    "kernel": 8564,
+    "ordered": 1284
+  },
+  "total": 74706,
+  "scope": "all 2x2 idempotents over F2,F3,F5; finite controls only; third-projector counterexample over Z"
+}
