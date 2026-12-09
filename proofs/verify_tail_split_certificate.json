@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "counts": {
+    "idempotent": 2,
+    "factor_residue": 10,
+    "local_integrality": 12,
+    "partition": 1,
+    "orthogonality": 16,
+    "exact_shift_reconstruction": 260,
+    "actual_mod": 512,
+    "quotient_crt": 2560
+  },
+  "total": 3373,
+  "mod3072_classes": {
+    "-8": 3052,
+    "-4": 3056,
+    "0": 3060,
+    "4": 3064,
+    "8": 3068
+  },
+  "projector_degrees": [
+    5,
+    5
+  ],
+  "scope": "exact finite control, synthetic quotient congruences; no global Skolem result"
+}
