@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "counts": {
+    "trimmed": 8270,
+    "extreme_count": 8270,
+    "upper": 8270,
+    "lower": 8270,
+    "deep_count": 8270,
+    "counts": 7260,
+    "discrepancy": 7260,
+    "root_lift": 96,
+    "crt": 3,
+    "actual_prefix": 2412,
+    "spacing": 196,
+    "extract": 540,
+    "tail_unit_formula": 480,
+    "tail_lost_depth": 480,
+    "good_prime_continuity": 960
+  },
+  "total": 61037,
+  "roots": [
+    {
+      "r": 0,
+      "digits": 16,
+      "R": "58944887598029887138824342482"
+    },
+    {
+      "r": 4,
+      "digits": 16,
+      "R": "36758444985256678418935019565"
+    },
+    {
+      "r": 8,
+      "digits": 16,
+      "R": "99477592180827058871408977898"
+    }
+  ],
+  "scope": "finite truncated-depth controls, synthetic spacing pairs, actual modular tail differences; no true high event claimed"
+}
