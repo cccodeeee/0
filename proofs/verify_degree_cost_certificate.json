@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "filtered": 1720,
+    "evaluation": 800,
+    "residual": 794,
+    "reconstruction": 130,
+    "length": 130,
+    "counterexample": 12
+  },
+  "total": 3586,
+  "scope": "100 sampled two-map one-variable models over Z/4,Z/8,Z/9; exact orbit and residual module reconstruction"
+}
