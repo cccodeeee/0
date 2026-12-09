@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "existence": 1184,
+    "filtration": 2488,
+    "weights": 80,
+    "obstruction": 1144,
+    "adapted": 2528,
+    "affine": 0
+  },
+  "total": 7424,
+  "scope": "1024 exhaustive F2 quadratic maps d=2 (linear plus quadratic parts); 100 sampled F3 d=2, 60 sampled F2 d=3; all invertible linear bases independently compared; formal polynomial coefficients"
+}
