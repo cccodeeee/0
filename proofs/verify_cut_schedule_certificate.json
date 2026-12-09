@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "image": 16640,
+    "transition": 131554,
+    "submod": 1064960,
+    "dp": 260,
+    "lower": 260,
+    "greedy": 260
+  },
+  "total": 1213934,
+  "witness": {
+    "p": 2,
+    "h": 1,
+    "F": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "pre": [
+      0,
+      0,
+      0,
+      4,
+      7,
+      7
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "peak": 3,
+    "best": 2
+  },
+  "scope": "260 sampled 3-input 3-output DAGs over F2,F3,Z/4; all cut pairs, complete input enumeration, all legal topological schedules"
+}
