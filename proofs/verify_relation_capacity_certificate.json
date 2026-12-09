@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "hilbert": 63,
+    "relations": 13937,
+    "generators": 6,
+    "stable": 3311,
+    "smith": 560,
+    "gradedLength": 91
+  },
+  "total": 17968,
+  "scope": "formal monomial identities, Veronese monomial counts, 240 sampled 3x3 modular matrices with exhaustive image comparison at all precisions, weighted quadratic feature length"
+}
