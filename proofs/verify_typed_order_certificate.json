@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "prefix": 2211,
+    "pair": 2211,
+    "stop": 2211,
+    "prune": 2211,
+    "compression": 2211,
+    "decode": 2211,
+    "examples": 2
+  },
+  "total": 13268,
+  "cases": 2211,
+  "scope": "1875 exhaustive scalar two-state binary models over F2 (625 transitions x 3 accept sets); 336 deterministic sampled typed three-state models over Z/2,4,8; accepted adjacent swap only"
+}
