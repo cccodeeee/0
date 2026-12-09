@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "counts": {
+    "period": 39,
+    "uniform_count": 4095,
+    "dependency": 500,
+    "lift": 1875,
+    "construction": 225,
+    "progression": 225,
+    "local_bijection": 245,
+    "local_isometry": 18960
+  },
+  "total": 26164,
+  "examples": [
+    {
+      "m": 5,
+      "P": 120,
+      "each_residue_count": 24,
+      "branches": 5
+    },
+    {
+      "m": 13,
+      "P": 2184,
+      "each_residue_count": 168,
+      "branches": 5
+    },
+    {
+      "m": 26,
+      "P": 2184,
+      "each_residue_count": 84,
+      "branches": 5
+    },
+    {
+      "m": 35,
+      "P": 1680,
+      "each_residue_count": 48,
+      "branches": 5
+    },
+    {
+      "m": 39,
+      "P": 2184,
+      "each_residue_count": 56,
+      "branches": 5
+    }
+  ],
+  "scope": "finite tests of period and exact modular distribution, constructive lifts; no Skolem solution"
+}
